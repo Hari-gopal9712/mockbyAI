@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InterviewPro AI — AI-Powered Mock Interview & Candidate Assessment Platform
 
 A full-stack AI mock interview and candidate practice assessment platform built with **React + TypeScript + Tailwind CSS + Recharts**, **Python + FastAPI**, **MySQL** (with SQLAlchemy ORM and SQLite local-dev fallback), and **Google Gemini API** for contextual interview questions, follow-ups, and rubric-based answer evaluation.
@@ -60,3 +61,6 @@ Open `http://localhost:5173` in your browser (Vite proxies `/api/*` to `http://1
 # Frontend TypeScript check + Vite production build
 npm --prefix frontend run build
 ```
+=======
+# mockbyAI
+>>>>>>> ebf486a13e0f6e15bfbcd7d4e9ff371763eed4b1
